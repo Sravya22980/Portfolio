@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-pf-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pappu Naga Sravya — Frontend & React Developer</title>
+  <meta name="description" content="Portfolio of Pappu Naga Sravya — Frontend & React Developer crafting fast, accessible, and delightful web experiences." />
+  <meta property="og:title" content="Pappu Naga Sravya — Frontend & React Developer" />
+  <meta property="og:description" content="Portfolio of Pappu Naga Sravya — Frontend & React Developer crafting fast, accessible, and delightful web experiences." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="pf-root">
+    <!-- Loader -->
+    <div id="pf-loader" class="pf-loader" aria-hidden="true">
+      <div class="pf-loader-name" id="loaderName"></div>
+      <div class="pf-loader-bar"><span></span></div>
+    </div>
+    <!-- Cursor + BG -->
+    <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+    <div class="pf-bg" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="grid"></div>
+    </div>
+    <!-- Scroll progress -->
+    <div class="scroll-progress"><div id="scrollBar"></div></div>
+    <!-- NAV -->
+    <header class="pf-nav glass">
+      <a href="#home" class="brand">
+        <span class="brand-mark">PS</span>
+        <span class="brand-text">Sravya</span>
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☾</button>
+    </header>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-copy reveal">
+        <span class="eyebrow glass">Available for opportunities</span>
+        <h1>Hi, I'm <span class="grad">Pappu Naga Sravya</span></h1>
+        <h2 class="typed-line"><span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lede">
+          I craft fast, accessible, and visually polished web interfaces with React and modern
+          JavaScript — turning ideas into products people love to use.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#" download><span>Download Resume</span></a>
+          <a class="btn btn-ghost" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2+</b><span>Years building</span></div>
+          <div><b>15+</b><span>Projects</span></div>
+          <div><b>10+</b><span>Technologies</span></div>
+        </div>
+      </div>
+      <div class="hero-avatar reveal">
+        <div class="avatar-ring"></div>
+        <div class="avatar-glass glass">
+          <img src="profile.png" alt="Pappu Naga Sravya" width="420" height="420"
+               onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'font-family:Poppins;font-size:96px;font-weight:800;color:#fff;background:linear-gradient(135deg,#2563eb,#38bdf8);width:100%;height:100%;display:grid;place-items:center\'>PS</div>'" />
+        </div>
+        <div class="chip chip-1 glass">⚛ React</div>
+        <div class="chip chip-2 glass">◐ UI/UX</div>
+        <div class="chip chip-3 glass">⚡ Fast</div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">About</span>
+        <h3>A developer who cares about the details</h3>
+      </div>
+      <div class="about-grid">
+        <div class="glass card reveal">
+          <p>I'm a frontend engineer focused on building interfaces that feel effortless. With hands-on experience across React, JavaScript, and design systems, I love turning complex flows into simple, delightful products.</p>
+          <p>Currently an <b>Associate Software Engineer at Bhargo Innovations</b> — shipping features, obsessing over polish, and collaborating across the stack.</p>
+        </div>
+        <div class="strength-grid">
+          <div class="glass strength reveal"><h4>Responsive Design</h4><p>Pixel-perfect on every screen.</p></div>
+          <div class="glass strength reveal"><h4>API Integration</h4><p>REST, auth, caching, error UX.</p></div>
+          <div class="glass strength reveal"><h4>UI/UX Development</h4><p>Systems, motion, accessibility.</p></div>
+          <div class="glass strength reveal"><h4>Problem Solving</h4><p>Break down, ship, iterate.</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">Toolbox</span>
+        <h3>Skills & Technologies</h3>
+      </div>
+      <div class="skills-wrap" id="skillsWrap"></div>
+    </section>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">Journey</span>
+        <h3>Experience Timeline</h3>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">Work</span>
+        <h3>Selected Projects</h3>
+      </div>
+      <div class="filters reveal">
+        <button class="pf-filter active" data-tag="all">All</button>
+        <button class="pf-filter" data-tag="web">Web</button>
+        <button class="pf-filter" data-tag="app">Apps</button>
+        <button class="pf-filter" data-tag="ai">AI</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">Impact</span>
+        <h3>By the numbers</h3>
+      </div>
+      <div class="stats-grid">
+        <div class="glass stat"><div class="counter" data-count="15">0</div><div class="stat-label">Projects Delivered</div></div>
+        <div class="glass stat"><div class="counter" data-count="2">0</div><div class="stat-label">Years of Experience</div></div>
+        <div class="glass stat"><div class="counter" data-count="10">0</div><div class="stat-label">Technologies</div></div>
+        <div class="glass stat"><div class="counter" data-count="30">0</div><div class="stat-label">Cups of Coffee / Week</div></div>
+      </div>
+    </section>
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-title reveal">
+        <span class="kicker">Say hello</span>
+        <h3>Let's build something great</h3>
+      </div>
+      <div class="contact-grid">
+        <div class="glass card reveal">
+          <h4>Contact info</h4>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:pnagasravya@gmail.com">pnagasravya@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+916303993250">+91 6303993250</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/pappu-naga-sravya-394a872a0" target="_blank" rel="noreferrer">pappu-naga-sravya-394a872a0</a></li>
+            <li><span>GitHub</span><a href="https://github.com/Sravya22980" target="_blank" rel="noreferrer">github.com/Sravya22980</a></li>
+          </ul>
+        </div>
+        <form id="contactForm" class="glass card reveal">
+          <div class="row">
+            <label><span>Name</span><input required type="text" name="name" placeholder="Your name" /></label>
+            <label><span>Email</span><input required type="email" name="email" placeholder="you@company.com" /></label>
+          </div>
+          <label><span>Message</span><textarea required rows="5" name="message" placeholder="Tell me about your project…"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <div id="formStatus" class="form-status"></div>
+        </form>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="pf-footer">
+      <div>© <span id="year"></span> Pappu Naga Sravya · Crafted with care</div>
+      <div class="socials">
+        <a href="#" class="glass social" aria-label="LinkedIn">Li</a>
+        <a href="#" class="glass social" aria-label="GitHub">Gh</a>
+        <a href="#" class="glass social" aria-label="Twitter">Tw</a>
+        <a href="#" class="glass social" aria-label="Instagram">In</a>
+      </div>
+    </footer>
+    <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
